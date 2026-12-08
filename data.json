@@ -20,7 +20,7 @@
     "description": "Cosplayer"
   },
   "background": {
-    "image": "",
+    "image": "yuiwallpaper.jpeg",
     "blur": 5,
     "darkness": 64,
     "saturation": 0,
@@ -51,7 +51,7 @@
   "accounts": [],
   "emptyAccountsText": "Bağlantılar yakında burada olacak.",
   "footer": {
-    "copyright": "© {year} Yui. Tüm hakları saklıdır.",
+    "copyright": "© 2026 Yui. Tüm hakları saklıdır.",
     "poweredBy": "Powered by",
     "poweredByName": "www.eternalproduction.net",
     "poweredByUrl": "https://www.eternalproduction.net"
