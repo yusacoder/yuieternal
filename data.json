@@ -22,7 +22,7 @@
 "background": {
     "image": "yuiwallpaper.jpeg",
     "blur": 15,
-    "darkness": 10*,
+    "darkness": 10,
     "saturation": 100,
     "zoom": 1.08,
     "positionX": 50,
