@@ -1,3 +1,4 @@
+
 {
   "site": {
     "name": "Yui",
@@ -19,7 +20,7 @@
     "verified": false,
     "description": "Cosplayer"
   },
-"background": {
+  "background": {
     "image": "yuiwallpaper.jpeg",
     "blur": 15,
     "darkness": 10,
@@ -48,7 +49,32 @@
     "discoverText": "Tüm sosyal medya hesaplarımı keşfetmek için Hesaplar sayfasını ziyaret et.",
     "discoverLabel": "Hesapları görüntüle"
   },
-  "accounts": [],
+  "accounts": [
+    {
+      "name": "Instagram",
+      "username": "@yuuiniz",
+      "url": "https://www.instagram.com/yuuiniz",
+      "icon": "instagram"
+    },
+    {
+      "name": "TikTok",
+      "username": "@yuuiniz",
+      "url": "https://www.tiktok.com/@yuuiniz",
+      "icon": "tiktok"
+    },
+    {
+      "name": "Threads",
+      "username": "@yuuiniz",
+      "url": "https://www.threads.com/@yuuiniz",
+      "icon": "threads"
+    },
+    {
+      "name": "Discord",
+      "username": "Discord Sunucusu",
+      "url": "https://discord.gg/xrfan3DgWv",
+      "icon": "discord"
+    }
+  ],
   "emptyAccountsText": "Bağlantılar yakında burada olacak.",
   "footer": {
     "copyright": "© 2026 Yui. Tüm hakları saklıdır.",
