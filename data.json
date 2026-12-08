@@ -1,0 +1,59 @@
+{
+  "site": {
+    "name": "Yui",
+    "title": "Yui | Cosplayer",
+    "description": "Yui – cosplayer. Resmi profil ve bağlantılar.",
+    "year": "2026",
+    "locale": "tr"
+  },
+  "branding": {
+    "logo": "ユイ",
+    "logoSubtitle": "COSPLAYER",
+    "favicon": "assets/favicon.svg"
+  },
+  "profile": {
+    "name": "Yui",
+    "username": "ユイ",
+    "avatar": "",
+    "avatarFallback": "Y",
+    "verified": false,
+    "description": "Cosplayer"
+  },
+  "background": {
+    "image": "",
+    "blur": 5,
+    "darkness": 64,
+    "saturation": 0,
+    "zoom": 1.08,
+    "positionX": 50,
+    "positionY": 50,
+    "fixed": true
+  },
+  "theme": {
+    "background": "#080808",
+    "surface": "#111111",
+    "text": "#FFFFFF",
+    "muted": "#A0A0A0",
+    "accent": "#D5C6A0",
+    "border": "rgba(255,255,255,0.12)"
+  },
+  "navigation": {
+    "home": "Ana Sayfa",
+    "accounts": "Hesaplar",
+    "accountsEyebrow": "BAĞLANTILAR",
+    "accountsTitle": "Bizi takip edin",
+    "accountsDescription": "Yui'nin tüm bağlantıları tek bir yerde."
+  },
+  "home": {
+    "discoverText": "Tüm sosyal medya hesaplarımı keşfetmek için Hesaplar sayfasını ziyaret et.",
+    "discoverLabel": "Hesapları görüntüle"
+  },
+  "accounts": [],
+  "emptyAccountsText": "Bağlantılar yakında burada olacak.",
+  "footer": {
+    "copyright": "© {year} Yui. Tüm hakları saklıdır.",
+    "poweredBy": "Powered by",
+    "poweredByName": "www.eternalproduction.net",
+    "poweredByUrl": "https://www.eternalproduction.net"
+  }
+}
