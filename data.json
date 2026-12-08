@@ -19,11 +19,11 @@
     "verified": false,
     "description": "Cosplayer"
   },
-  "background": {
+"background": {
     "image": "yuiwallpaper.jpeg",
     "blur": 5,
-    "darkness": 64,
-    "saturation": 0,
+    "darkness": 0,
+    "saturation": 100,
     "zoom": 1.08,
     "positionX": 50,
     "positionY": 50,
