@@ -52,19 +52,19 @@
   "accounts": [
     {
       "name": "Instagram",
-      "username": "@yuuiniz",
+      "username": "İnstagram",
       "url": "https://www.instagram.com/yuuiniz",
       "icon": "instagram"
     },
     {
       "name": "TikTok",
-      "username": "@yuuiniz",
+      "username": "TikTok",
       "url": "https://www.tiktok.com/@yuuiniz",
       "icon": "tiktok"
     },
     {
       "name": "Threads",
-      "username": "@yuuiniz",
+      "username": "Threads",
       "url": "https://www.threads.com/@yuuiniz",
       "icon": "threads"
     },
