@@ -1,3 +1,4 @@
+import "./eternal-cms.js";
 const defaults = {
   site: { name: "Yui", title: "Yui | Cosplayer", description: "Yui – cosplayer. Resmi profil ve bağlantılar.", year: new Date().getFullYear(), locale: "tr" },
   branding: { logo: "ユイ", logoSubtitle: "COSPLAYER", favicon: "assets/favicon.svg" },
@@ -152,7 +153,7 @@ async function init() {
   let raw;
   try { const response = await fetch(new URL("data.json", import.meta.url), { cache: "no-store" }); if (!response.ok) throw new Error("data.json unavailable"); raw = await response.json(); }
   catch (error) { console.error("Yui settings could not be loaded; using safe defaults.", error); raw = {}; }
-  const data = merge(defaults, raw);
+  const data = window.EternalCMS.applyCosplay(merge(defaults, raw), await window.EternalCMS.read());
   document.documentElement.lang = data.site.locale || "tr";
   document.title = data.site.title || data.site.name;
   document.querySelector('meta[name="description"]').content = data.site.description;
@@ -233,3 +234,4 @@ function showView(name) {
   });
 }
 init();
+
